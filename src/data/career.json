@@ -4,16 +4,16 @@
     "role": "SRE/Devops Engineer",
     "period": "Nov 2025 - Present",
     "type": "Full time job",
-    "description": "",
-    "skills": ["monitoring network", "log aggregation of network devices","Vcenter","infrastructure management"]
+    "description": "Focused on infrastructure-layer reliability, observability, and operational tooling. Worked with Prometheus, Grafana, ELK, VMware ESXi, Linux systems, log servers, alerting systems, Nexus repositories, and custom exporters to improve visibility across network, virtualization, storage, and platform services.",
+    "skills": ["VMware ESXi", "Nexus Repository", "grafana", "Zabbix" ,"etc"]
   },
   {
     "company": "Bit24 ",
     "role": "DevOps Engineer",
     "period": "Sep 2024 - Sep 2025",
     "type": "Full time job",
-    "description": "Specializing in Business Research Methods and Strategic HRM. Applying analytical frameworks to human capital management.",
-    "skills": ["React", "Node.js", "PostgreSQL", "Docker"]
+    "description": "Worked on infrastructure automation, containerized environments, CI/CD operations, and production monitoring systems.",
+    "skills": ["Docker", "cluster-management", "fullnode managment","Ansible", "etc"]
   },
   {
     "company": "Go2tr/G2train ",
@@ -21,7 +21,7 @@
     "period": "July 2023 - Sep 2024",
     "type": "Full time job",
     "description": "Specializing in Business Research Methods and Strategic HRM. Applying analytical frameworks to human capital management.",
-    "skills": ["React", "Node.js", "PostgreSQL", "Docker"]
+    "skills": ["Kubernetes", "CICD", "automation", "Docker"]
   },
   {
     "company": "Tabriz University",

@@ -1,8 +1,8 @@
 {
   "name": "Zahra Ghasemzade",
   "photoUrl": "favicon.svg",
-  "intro": "A brief, compelling introduction about who you are and what you do. Mention your core philosophy, your passion for building digital products, and your drive for creating efficient, high-impact solutions.",
-  "introHtml": "A brief, compelling introduction about who you are and what you do. Mention your core <span class='text-white font-bold'>philosophy</span>, your passion for building digital products, and your drive for creating <span class='text-white font-bold'>efficient</span>, <span class='text-white font-bold'>high-impact</span> solutions.",
+  "intro": "SRE / DevOps / Platform Engineer with experience building reliable infrastructure, observability systems, Automation, CI/CD platforms, and operational tooling for production environments.",
+  "introHtml": "I build and operate reliable infrastructure, observability systems, CI/CD platforms, and operational tooling for production environments. My work combines infrastructure-focused SRE practices with DevOps engineering experience across monitoring, logging, virtualization, Linux systems, container platforms, and automation.",
   "webpageTitle": "Zahra Ghasemzade",
   "resumeUrl": "https://example-files.online-convert.com/document/pdf/example.pdf",
 
@@ -21,27 +21,15 @@
       "showInContact": true
     },
     {
-      "name": "Leetcode",
-      "url": "#",
+      "name": "Telegram",
+      "url": "https://tm.me/zahraQ99",
       "icon": "devicon-plain:leetcode",
-      "showInContact": false
-    },
-    {
-      "name": "Behance",
-      "url": "#",
-      "icon": "devicon-plain:behance",
       "showInContact": false
     },
     {
       "name": "Email",
       "url": "mailto:Zahraghasemzade.tu@gmail.com",
       "icon": "mdi:email",
-      "showInContact": true
-    },
-    {
-      "name": "Messenger",
-      "url": "#",
-      "icon": "mdi:facebook-messenger",
       "showInContact": true
     }
   ]
