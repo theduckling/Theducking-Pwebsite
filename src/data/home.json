@@ -1,6 +1,6 @@
 {
   "name": "Zahra Ghasemzade",
-  "photoUrl": "favicon.svg",
+  "photoUrl": "zg-favicon-transparent.svg",
   "intro": "SRE / DevOps / Platform Engineer with experience building reliable infrastructure, observability systems, Automation, CI/CD platforms, and operational tooling for production environments.",
   "introHtml": "I build and operate reliable infrastructure, observability systems, CI/CD platforms, and operational tooling for production environments. My work combines infrastructure-focused SRE practices with DevOps engineering experience across monitoring, logging, virtualization, Linux systems, container platforms, and automation.",
   "webpageTitle": "Zahra Ghasemzade",
@@ -16,7 +16,7 @@
     },
     {
       "name": "LinkedIn",
-      "url": "https://linkedin.com/in/Zahraghasemzade",
+      "url": "https://ir.linkedin.com/in/zahra-ghasemzade",
       "icon": "mdi:linkedin",
       "showInContact": true
     },

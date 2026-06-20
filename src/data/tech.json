@@ -1,34 +1,36 @@
 {
   "categories": [
     {
-      "title": "Mobile Development",
+      "title": "programming languages",
       "skills": [
-        { "name": "Flutter", "level": 3, "icon": "skill-icons:flutter-dark" },
-        { "name": "Dart", "level": 3, "icon": "skill-icons:dart-dark" },
-        { "name": "Kotlin", "level": 1, "icon": "skill-icons:kotlin-dark" }
+        { "name": "Python", "level": 3, "icon": "skill-icons:python-dark" },
+        { "name": "Go", "level": 3, "icon": "skill-icons:golang" },
+        { "name": "Bash", "level": 1, "icon": "skill-icons:bash-dark" }
       ]
     },
     {
-      "title": "Frontend",
+      "title": "DevOps Tools",
       "skills": [
-        { "name": "Astro", "level": 2, "icon": "skill-icons:astro" },
-        { "name": "HTML", "level": 2, "icon": "skill-icons:html" },
-        { "name": "CSS", "level": 2, "icon": "skill-icons:css" },
-        { "name": "Tailwind CSS", "level": 1, "icon": "skill-icons:tailwindcss-dark" }
+        { "name": "Docker", "level": 2, "icon": "skill-icons:docker" },
+        { "name": "Kubernetes", "level": 1, "icon": "skill-icons:kubernetes" },
+        { "name": "Terraform", "level": 1, "icon": "skill-icons:terraform-dark" },
+        { "name": "Ansible", "level": 2, "icon": "skill-icons:ansible" },
+        { "name": "Prometheus", "level": 2, "icon": "skill-icons:prometheus" },
+        { "name": "Grafana", "level": 2, "icon": "skill-icons:grafana-dark" },
+        { "name": "ELK Stack", "level": 1, "icon": "skill-icons:elasticsearch-dark" }
       ]
     },
     {
-      "title": "Backend",
+      "title": "virtualization and cloud",
       "skills": [
-        { "name": "FastAPI", "level": 2, "icon": "skill-icons:fastapi" },
-        { "name": "Python", "level": 2, "icon": "skill-icons:python-dark" },
-        { "name": "Firebase", "level": 3, "icon": "vscode-icons:file-type-firebase" }
+        { "name": "Amazon Web Services (AWS)", "level": 2, "icon": "skill-icons:aws-dark" },
+        { "name": "Linux", "level": 1, "icon": "skill-icons:linux-dark" }
       ]
     },
     {
       "title": "Database",
       "skills": [
-        { "name": "SQLite", "level": 3, "icon": "skill-icons:sqlite" },
+        { "name": "MySQL", "level": 3, "icon": "skill-icons:mysql-dark" },
         { "name": "PostgreSQL", "level": 2, "icon": "skill-icons:postgresql-dark" }
       ]
     }

@@ -2,7 +2,7 @@
   {
     "title": "Ansible automation repo",
     "description": "",
-    "images": ["astro-01.webp", "astro-02.jpeg"],
+    "images": ["favicon.png"],
     "tech": ["Astro", "Tailwind"],
     "platforms": ["web"],
     "link": "https://astro.build/themes/details/career-portfolio-data-driven-astro-ssg/",
@@ -11,7 +11,7 @@
   {
     "title": "Demo Mobile App",
     "description": "A high-performance mobile application built with modern frameworks to showcase technical expertise.",
-    "images": ["astro-02.jpeg", "#"],
+    "images": ["favicon.png", "#"],
     "tech": ["Flutter", "Dart", "REST API"],
     "platforms": ["apple-ios", "android"],
     "link": "https://github.com/nbakh16/career-portfolio-template",
